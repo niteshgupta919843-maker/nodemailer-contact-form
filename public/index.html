@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admission Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Admission Form</h2>
+
+  <form id="admissionForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="text" id="phone" placeholder="Phone Number" required>
+
+    <select id="course">
+      <option value="BCA">BCA</option>
+      <option value="BTech">BTech</option>
+      <option value="MBA">MBA</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <p id="msg"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
